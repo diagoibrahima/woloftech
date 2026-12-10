@@ -1,6 +1,22 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E0",
+        "season":  15,
+        "episode":  0,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Dakar Bitcoin Days : de 2022 à aujourd\u0027hui avec Sebastien Ramos",
+        "date":  "2026-12-10",
+        "duration":  "00:15:06",
+        "summary":  "Bitcoin au Sénégal : comment est né Dakar Bitcoin Days, le forum 100 % Bitcoin de Dakar ? Sébastien Ramos, cofondateur de l\u0027événement, raconte tout en wolof dans ce…",
+        "description":  "Bitcoin au Sénégal : comment est né Dakar Bitcoin Days, le forum 100 % Bitcoin de Dakar ? Sébastien Ramos, cofondateur de l\u0027événement, raconte tout en wolof dans ce premier épisode de WolofTech Live.Enregistré sur place pendant la 4e édition des Dakar Bitcoin Days (27-28 novembre 2026, SEANEMA – Sea Plaza, Dakar), cet épisode revient sur l\u0027histoire du Bitcoin au Sénégal .Dans cet épisode, vous allez découvrir :▪ Comment et pourquoi Dakar Bitcoin Days a été créé▪ Comment le Bitcoin s\u0027est fait connaître au Sénégal ▪ Les opportunités concrètes du Bitcoin pour les entrepreneurs et les jeunes Sénégalais▪ Ce que l\u0027avenir réserve à la communauté Bitcoin de Dakar🎙 WolofTech Live : 10 épisodes enregistrés aux Dakar Bitcoin Days. Le Bitcoin, on vous explique tout en wolof !🔔 Abonnez-vous pour ne rater aucun épisode de la série💬 Et vous, avez-vous déjà utilisé le Bitcoin ? Dites-le-nous en commentaire🔁 Partagez avec quelqu\u0027un qui veut comprendre le Bitcoin🌐 Podcast : https://www.woloftech.sn🌐 Dakar Bitcoin Days : https://dakarbitcoindays.comVous organisez un événement ? WolofTech Live enregistre son podcast sur place. Contact : www.woloftech.snUne production de La Maison du Podcast, en collaboration avec Dakar Bitcoin Days.#Bitcoin #BitcoinSénégal #DakarBitcoinDays #WolofTech #TechSénégal",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/131082646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438974225-44100-2-d58c861e26e3e.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Dakar-Bitcoin-Days--de-2022--aujourdhui-avec-Sebastien-Ramos-e3tuqum",
+        "video":  "uxtX77nV3mQ",
+        "image":  "assets/episodes/s15e0.jpg"
+    },
+    {
         "id":  "S15E7",
         "season":  15,
         "episode":  7,
