@@ -1,9 +1,25 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
-        "id":  "S15E0",
+        "id":  "S15E9",
         "season":  15,
-        "episode":  0,
+        "episode":  9,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Bitcoin : Comment démocratiser son utilisation auprès de toute la population ? | Idrissa SECK",
+        "date":  "2026-12-11",
+        "duration":  "00:05:55",
+        "summary":  "Dans cet mini épisode, nous recevons Idrissa, initiateur de xamle Bitcoin, une initiative qui ambitionne de faire découvrir et démocratiser le Bitcoin auprès de toute la…",
+        "description":  "Dans cet mini épisode, nous recevons Idrissa, initiateur de xamle Bitcoin, une initiative qui ambitionne de faire découvrir et démocratiser le Bitcoin auprès de toute la population sénégalaise.Au cours de cet échange, Idrissa nous explique comment le Bitcoin peut transformer les habitudes financières et ouvrir de nouvelles opportunités économiques au Sénégal.Pour Idrissa, il est essentiel de comprendre ces nouvelles technologies dès aujourd\u0027hui, car elles pourraient jouer un rôle majeur dans l\u0027avenir de la finance.Le Bitcoin est-il une opportunité pour le Sénégal ? Comment peut-il faciliter le commerce et les échanges internationaux ?Découvrez notre échange et partagez votre avis en commentaire !👍 Abonnez-vous à WolofTech pour découvrir davantage de contenus sur la technologie, l\u0027innovation, la fintech et les opportunités du numérique en Afrique.#Bitcoin #BitcoinSenegal #Cryptomonnaie #Fintech #WolofTech #Blockchain #FinanceDigitale #Senegal #InnovationTechnologique",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/131189399/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439120089-44100-2-7b69ab291e6b6.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Bitcoin--Comment-dmocratiser-son-utilisation-auprs-de-toute-la-population----Idrissa-SECK-e3u236n",
+        "video":  "s1k7iHkAlyA",
+        "image":  "assets/episodes/s15e9.jpg"
+    },
+    {
+        "id":  "S15E8",
+        "season":  15,
+        "episode":  8,
         "part":  0,
         "kind":  "episode",
         "title":  "Dakar Bitcoin Days : de 2022 à aujourd\u0027hui avec Sebastien Ramos",
@@ -14,7 +30,7 @@ window.WT_EPISODES = [
         "audio":  "https://anchor.fm/s/2d912044/podcast/play/131082646/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438974225-44100-2-d58c861e26e3e.mp3",
         "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Dakar-Bitcoin-Days--de-2022--aujourdhui-avec-Sebastien-Ramos-e3tuqum",
         "video":  "uxtX77nV3mQ",
-        "image":  "assets/episodes/s15e0.jpg"
+        "image":  "assets/episodes/s15e8.jpg"
     },
     {
         "id":  "S15E7",
