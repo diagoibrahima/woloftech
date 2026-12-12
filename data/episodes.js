@@ -1,6 +1,22 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E10",
+        "season":  15,
+        "episode":  10,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "L\u0027argent, l\u0027épargne et l\u0027avenir : Pourquoi faut-il mieux s\u0027éduquer financièrement ? |Brice Dier KOUE",
+        "date":  "2026-12-12",
+        "duration":  "00:07:41",
+        "summary":  "Dans cette interview exclusive avec Brice Dier KOUE de Wave, nous abordons un sujet essentiel pour nos sociétés : l\u0027importance de l\u0027éducation financière en Afrique et…",
+        "description":  "Dans cette interview exclusive avec Brice Dier KOUE de Wave, nous abordons un sujet essentiel pour nos sociétés : l\u0027importance de l\u0027éducation financière en Afrique et particulièrement au Sénégal.Comment apprendre à mieux gérer son argent ? Comment réussir à épargner, même avec de petits revenus ? Quels sont les bons réflexes à adopter pour mieux gérer ses finances au quotidien ?Au cours de cet échange, Brice Dier KOUE partage des conseils pratiques pour développer de bonnes habitudes financières et nous livre notamment une astuce simple pour réussir à mettre de l\u0027argent de côté progressivement, même avec de petites sommes.Nous discutons également de l\u0027évolution de l\u0027éducation à notre époque. Aujourd\u0027hui, apprendre ne se limite plus aux salles de classe : les grands événements, les rencontres, les échanges et les expériences constituent aussi de véritables espaces d\u0027apprentissage et de partage de connaissances.Une conversation enrichissante pour tous ceux qui souhaitent améliorer leur gestion financière et développer une meilleure culture de l\u0027épargne.WolofTech**, le podcast qui démocratise les connaissances et rend la technologie, l\u0027économie et l\u0027innovation accessibles à tous.👍 Si cette interview vous a été utile, pensez à liker la vidéo, à la partager et à vous abonner à la chaîne pour découvrir nos prochaines rencontres.🔔 Activez la cloche pour ne manquer aucun épisode !#EducationFinanciere #Epargne #WaveSenegal #GestionFinanciere #WolofTech #Finance #Senegal #CultureFinanciere",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/131242278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fc69f067c-4514-2831-cdf7-4deb40b2549e.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Largent--lpargne-et-lavenir--Pourquoi-faut-il-mieux-sduquer-financirement---Brice-Dier-KOUE-e3u3mr6",
+        "video":  "O8h6y1-vzlQ",
+        "image":  "assets/episodes/s15e10.jpg"
+    },
+    {
         "id":  "S15E9",
         "season":  15,
         "episode":  9,
