@@ -1,6 +1,22 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E11",
+        "season":  15,
+        "episode":  11,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Stablecoins : une solution pour faciliter les paiements en Afrique ? I Ines Lowe SALL",
+        "date":  "2026-12-13",
+        "duration":  "00:11:48",
+        "summary":  "Les stablecoins peuvent-ils révolutionner les paiements et les échanges financiers en Afrique ? 🌍💰Dans cet interview au Dakar Bitcoin Days, nous recevons Inès Lowe…",
+        "description":  "Les stablecoins peuvent-ils révolutionner les paiements et les échanges financiers en Afrique ? 🌍💰Dans cet interview au Dakar Bitcoin Days, nous recevons Inès Lowe SALL, Global Senior Strategic Sales Manager chez Yellow Card, pour comprendre comment les stablecoins pourraient faciliter les transactions financières entre les différentes zones monétaires africaines.Malgré les initiatives comme le P SPI, les échanges financiers entre les pays africains restent confrontés à plusieurs difficultés : frais de transaction, conversion des devises, délais de transfert et fragmentation des systèmes monétaires.Face à ces défis, les stablecoins apparaissent comme une alternative intéressante pour faciliter les paiements transfrontaliers et renforcer les échanges commerciaux sur le continent.WolofTech : la technologie expliquée simplement, pour tous et dans nos langues.🔔 Abonnez-vous à la chaîne pour découvrir nos prochaines interviews sur la technologie, l\u0027innovation et l\u0027entrepreneuriat en Afrique.#Stablecoins #Cryptomonnaie #Fintech #Afrique #YellowCard #Bitcoin #PaiementMobile #WolofTech",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/131272083/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439230655-44100-2-772736e71bfea.m4a",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Stablecoins--une-solution-pour-faciliter-les-paiements-en-Afrique---I-Ines-Lowe-SALL-e3u4juj",
+        "video":  "5_0zxXyqiGA",
+        "image":  "assets/episodes/s15e11.jpg"
+    },
+    {
         "id":  "S15E10",
         "season":  15,
         "episode":  10,
