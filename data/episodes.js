@@ -1,6 +1,22 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E12",
+        "season":  15,
+        "episode":  12,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Cybersécurité au Sénégal : le Colonel Aly Mime lance un appel à la jeunesse et aux citoyens !",
+        "date":  "2026-12-16",
+        "duration":  "00:07:51",
+        "summary":  "Comment le Sénégal peut-il mieux protéger son espace numérique face aux cybermenaces ? Quel rôle les jeunes talents, les entreprises, l\u0027État et les citoyens doivent-ils…",
+        "description":  "Comment le Sénégal peut-il mieux protéger son espace numérique face aux cybermenaces ? Quel rôle les jeunes talents, les entreprises, l\u0027État et les citoyens doivent-ils jouer dans la cybersécurité ?À l\u0027occasion de la Nuit du Hack, nous avons reçu le Colonel Aly Mime, Directeur général de la Direction du Chiffre et de la Sécurité des Systèmes d\u0027Information (DCSSI) au Sénégal et parrain de cet événement.Dans cet entretien avec WolofTech, le Colonel partage sa vision de la cybersécurité au Sénégal et revient sur l\u0027importance de soutenir les initiatives qui permettent aux jeunes de révéler leurs compétences dans les domaines du hacking éthique, de la sécurité informatique et de la protection des systèmes d\u0027information.Très heureux de découvrir l\u0027engagement et la motivation des jeunes participants, il explique combien des événements comme la Nuit du Hack constituent des opportunités pour la jeunesse sénégalaise de démontrer son savoir-faire, de développer ses compétences et de saisir de nouvelles opportunités professionnelles.Pour lui, le Sénégal a besoin de ces talents pour renforcer la protection de son espace numérique.🔐 CYBERSÉCURITÉ : UNE RESPONSABILITÉ PARTAGÉELe Colonel Aly Mime rappelle également que la protection du cyberespace ne relève pas uniquement de l\u0027État. C\u0027est une responsabilité collective qui implique :\nL\u0027État, dans la mise en place des dispositifs de protection et de sécurité.\nLes entreprises, qui doivent renforcer la sécurité de leurs systèmes d\u0027information.\nLes citoyens, qui doivent adopter les bons réflexes face aux risques numériques.\nIl insiste notamment sur l\u0027importance de développer une véritable hygiène numérique à tous les niveaux : protéger ses données personnelles, sécuriser ses comptes, reconnaître les tentatives de phishing et adopter des comportements responsables sur Internet.Enfin, il souligne le rôle essentiel de la communication et de la sensibilisation pour faire comprendre les enjeux de la cybersécurité à toutes les couches de la population.Le Sénégal dispose de talents. Il est essentiel de leur donner les moyens de s\u0027exprimer, de progresser et de contribuer à la sécurité de notre environnement numérique.Si cette interview vous intéresse, aimez la vidéo, partagez-la et abonnez-vous à WolofTech pour découvrir davantage de conversations sur la technologie, l\u0027innovation, la cybersécurité et le numérique en Afrique.#Cybersecurite #Senegal #NuitDuHack #DCSSI #HygieneNumerique #WolofTech",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/131532749/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439592213-44100-2-b16eac844ca68.m4a",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Cyberscurit-au-Sngal--le-Colonel-Aly-Mime-lance-un-appel--la-jeunesse-et-aux-citoyens-e3ucigd",
+        "video":  "EvR7Azy8K6s",
+        "image":  "assets/episodes/s15e12.jpg"
+    },
+    {
         "id":  "S15E11",
         "season":  15,
         "episode":  11,
