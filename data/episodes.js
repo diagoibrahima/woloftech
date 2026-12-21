@@ -1,6 +1,22 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E16",
+        "season":  15,
+        "episode":  16,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Cybersécurité : Gérard Dacosta veut mettre son expertise au service du Sénégal | Gerard Dacosta",
+        "date":  "2026-12-21",
+        "duration":  "00:06:07",
+        "summary":  "À l\u0027occasion de la Nuit du Hack au Sénégal, nous avons rencontré Gérard Dacosta, Conseiller technique en cybersécurité auprès du Ministre de la Communication, des…",
+        "description":  "À l\u0027occasion de la Nuit du Hack au Sénégal, nous avons rencontré Gérard Dacosta, Conseiller technique en cybersécurité auprès du Ministre de la Communication, des Télécommunications et du Numérique du Sénégal.Ancien membre de l\u0027organisation et participant aux précédentes éditions, Gérard Dacosta revient sur son parcours et partage sa satisfaction de prendre part à cet événement aujourd\u0027hui dans une nouvelle posture : celle d\u0027un représentant du ministère, venu accompagner et soutenir les initiatives qui contribuent au développement de l\u0027écosystème de la cybersécurité au Sénégal.Dans cette interview, il revient notamment sur :- Son attachement à la Nuit du Hack et son évolution au fil des éditions.- Sa satisfaction de représenter le ministère à cet événement dédié à la cybersécurité.- L\u0027importance de sensibiliser les Sénégalais aux enjeux de la sécurité numérique.- Son engagement à travers RootSN pour promouvoir une meilleure culture de la cybersécurité.- Sa volonté de contribuer au renforcement de la sécurité des systèmes d\u0027information (SI) de l\u0027État du Sénégal.Un échange autour de l\u0027engagement, de la sensibilisation et de l\u0027avenir de la cybersécurité au Sénégal.Wolof Tech LIVE – Au cœur de vos événementsNous allons à la rencontre des acteurs qui font bouger l\u0027écosystème technologique africain pour décrypter les innovations, partager les expériences et donner la parole aux experts.\n🔔 Abonnez-vous à WolofTech pour découvrir nos prochaines interviews.🌐 Retrouvez-nous :- Site web : https://www.woloftech.sn- YouTube : WolofTech- Spotify et Apple Podcasts : WolofTech#NuitDuHack #Cybersecurite #Senegal #GérardDacosta #WolofTech #RootSN #SecuriteInformatique #CyberSecurity #NumeriqueSenegal",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/131900148/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F614eaddf-d1f5-ab9b-706e-6f97e5ca52d2.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Cyberscurit--Grard-Dacosta-veut-mettre-son-expertise-au-service-du-Sngal--Gerard-Dacosta-e3unp9k",
+        "video":  "Hl_YY0PFRCE",
+        "image":  "assets/episodes/s15e16.jpg"
+    },
+    {
         "id":  "S15E14",
         "season":  15,
         "episode":  14,
