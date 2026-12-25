@@ -1,6 +1,38 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E18",
+        "season":  15,
+        "episode":  18,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Cyberattaques, IA et sécurité : Abdoulaye Ly alerte les développeurs et les utilisateurs !",
+        "date":  "2026-12-25",
+        "duration":  "00:13:57",
+        "summary":  "À l\u0027occasion de la Nuit du Hack, nous avons reçu Abdoulaye Ly, ingénieur en cybersécurité et créateur de contenu tech, pour un échange autour des enjeux de la…",
+        "description":  "À l\u0027occasion de la Nuit du Hack, nous avons reçu Abdoulaye Ly, ingénieur en cybersécurité et créateur de contenu tech, pour un échange autour des enjeux de la cybersécurité, de la responsabilité de la jeunesse et des défis de la transformation numérique au Sénégal.\nTémoin de la forte mobilisation des jeunes autour de cet événement, Abdoulaye Ly exprime sa satisfaction et lance un appel à la jeunesse : prendre ses responsabilités, cultiver la curiosité et investir davantage dans la recherche de connaissances, dans l\u0027esprit de l\u0027héritage intellectuel de Cheikh Anta Diop.\nMais son message ne s\u0027adresse pas uniquement aux jeunes. Il interpelle également l\u0027État sur la situation d\u0027une jeunesse qui perd progressivement espoir, avec notamment les conséquences sociales qui alimentent le phénomène de l\u0027émigration clandestine. Pour lui, il est temps de faire moins de politique et de placer davantage la jeunesse au cœur des priorités nationales.\nDans cet entretien, Abdoulaye Ly partage également son analyse des récentes cyberattaques visant certaines structures et explique, à travers des exemples concrets, pourquoi la sécurité des applications doit être une priorité dès leur conception.\nAu programme de cette interview :\nLa montée en puissance de la jeunesse sénégalaise dans la cybersécurité.\nLe rôle de la Nuit du Hack dans la sensibilisation et la formation des jeunes.\nL\u0027appel à la responsabilité et à la recherche de connaissances.\nLes défis de la jeunesse sénégalaise et la responsabilité de l\u0027État.\nLes enseignements à tirer des cyberattaques contre certaines organisations.\nPourquoi les développeurs doivent intégrer la sécurité dès la conception des applications.\nLes précautions que doivent prendre les utilisateurs face aux mises à jour et aux applications.\nL\u0027intelligence artificielle : une nouvelle arme qui peut aussi renforcer les capacités des cybercriminels.\nL\u0027entrepreneuriat : pourquoi la patience reste indispensable.\nSon message est clair : la cybersécurité est une vigilance permanente. À l\u0027heure de la digitalisation et de l\u0027intelligence artificielle, la sécurité ne doit jamais être une option.\n🎙️ Une nouvelle interview de notre série WolofTech LIVE, au cœur des événements qui font avancer l\u0027écosystème technologique africain.\nAbonnez-vous à la chaîne pour découvrir davantage d\u0027interviews, de décryptages et de conversations autour de la technologie, de l\u0027innovation et du numérique.\n#Cybersecurite #NuitDuHack #Senegal #IntelligenceArtificielle #JeunesseSenegalaise #WolofTech #TransformationNumerique #EthicalHacking",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/132203514/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F86e40ac5-4797-4564-278f-4a03741b57ee.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Cyberattaques--IA-et-scurit--Abdoulaye-Ly-alerte-les-dveloppeurs-et-les-utilisateurs-e3v11hq",
+        "video":  "0Pf5l3ruMfg",
+        "image":  "assets/episodes/s15e18.jpg"
+    },
+    {
+        "id":  "S15E17",
+        "season":  15,
+        "episode":  17,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Produits locaux : une nouvelle opportunité grâce au Bitcoin | Zahra NIASSE",
+        "date":  "2026-12-24",
+        "duration":  "00:04:29",
+        "summary":  "Et si les produits locaux rencontraient les nouvelles opportunités du numérique ?Dans cet épisode du Podcast Wolof Tech, Zahra partage son expérience autour des produits…",
+        "description":  "Et si les produits locaux rencontraient les nouvelles opportunités du numérique ?Dans cet épisode du Podcast Wolof Tech, Zahra partage son expérience autour des produits locaux et de l\u0027utilisation du Bitcoin comme moyen de transaction.Une conversation qui met en lumière les initiatives locales, l\u0027innovation et les nouvelles perspectives offertes par le numérique.🎙️ Découvrez l\u0027intégralité de cet échange et plongez au cœur des discussions des Dakar Bitcoin Days.🔔 Abonnez-vous à notre chaîne YouTube Wolof Tech pour ne manquer aucun épisode !#WolofTech #Podcast #DakarBitcoinDays #Bitcoin #Innovation #ProduitsLocaux",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/132156415/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F32a7fc8b-3664-ed33-1977-5c95b06cfb64.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Produits-locaux--une-nouvelle-opportunit-grce-au-Bitcoin--Zahra-NIASSE-e3uvjhv",
+        "video":  "UCcIipbxHt0",
+        "image":  "assets/episodes/s15e17.jpg"
+    },
+    {
         "id":  "S15E16",
         "season":  15,
         "episode":  16,
