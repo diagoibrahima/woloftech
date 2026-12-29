@@ -1,6 +1,38 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E20",
+        "season":  15,
+        "episode":  20,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Dakar Bitcoin Days : 2 ans d\u0027expérience et d\u0027apprentissage du Bitcoin | Penda SOUMARE",
+        "date":  "2026-12-28",
+        "duration":  "00:05:08",
+        "summary":  "Dans cet épisode de Wolof Tech, nous recevons Penda Soumaré, fondatrice de Pack\u0027N\u0027COM, l\u0027agence de communication et d\u0027événementiel qui accompagne l\u0027organisation du Dakar…",
+        "description":  "Dans cet épisode de Wolof Tech, nous recevons Penda Soumaré, fondatrice de Pack\u0027N\u0027COM, l\u0027agence de communication et d\u0027événementiel qui accompagne l\u0027organisation du Dakar Bitcoin Days depuis deux ans.À travers ces années de collaboration, Penda nous raconte comment elle a progressivement découvert et appris à mieux comprendre le Bitcoin et son écosystème. Elle revient également sur l\u0027évolution des perceptions : alors qu\u0027au début, beaucoup de personnes étaient méfiantes vis-à-vis des cryptomonnaies, cette appréhension tend aujourd\u0027hui à diminuer grâce à la sensibilisation et aux échanges.Elle souligne aussi l\u0027intérêt de ces événements pour les jeunes qui découvrent le Bitcoin et les opportunités qu\u0027il peut offrir. Désormais, elle envisage même d\u0027intégrer le Bitcoin dans ses propres activités entrepreneuriales.Au-delà du Bitcoin, Penda partage les coulisses de l\u0027organisation du Dakar Bitcoin Days, notamment son plus grand défi : faire en sorte que tous les participants soient satisfaits, avec une attention particulière portée à l\u0027accueil et à la restauration !Elle évoque enfin l\u0027utilisation des nouvelles technologies, notamment les réseaux sociaux et les outils numériques, dans la communication et le développement de ses activités.📺 Découvrez cette conversation avec Penda Soumaré sur Wolof Tech et plongez dans les coulisses du Dakar Bitcoin Days !🔔 Abonnez-vous à Wolof Tech pour découvrir les acteurs de la technologie, du Bitcoin, de l\u0027intelligence artificielle et de l\u0027entrepreneuriat au Sénégal et en Afrique.#WolofTech #DakarBitcoinDays #BitcoinSenegal #Cryptomonnaies #PackNCOM #Entrepreneuriat #CommunicationEvenementielle #InnovationDigitale #Senegal",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/132456436/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F6e840d20-f6a8-bc14-00c2-2af7d933ca2e.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Dakar-Bitcoin-Days--2-ans-dexprience-et-dapprentissage-du-Bitcoin--Penda-SOUMARE-e3v8ohk",
+        "video":  "uNo9TA3SGfw",
+        "image":  "assets/episodes/s15e20.jpg"
+    },
+    {
+        "id":  "S15E19",
+        "season":  15,
+        "episode":  19,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Cybersécurité : sommes-nous prêts face aux menaces numériques de demain ? | Ousmane NDIAYE",
+        "date":  "2026-12-28",
+        "duration":  "00:17:58",
+        "summary":  "Le numérique évolue, les menaces aussi. Sommes-nous suffisamment préparés à relever les défis de demain ?À l’occasion de la Nuit du Hack, Ousmane Ndiaye partage sa…",
+        "description":  "Le numérique évolue, les menaces aussi. Sommes-nous suffisamment préparés à relever les défis de demain ?À l’occasion de la Nuit du Hack, Ousmane Ndiaye partage sa vision des enjeux du numérique et insiste sur l’importance de la sensibilisation, de la formation et de l’acquisition de compétences pour mieux faire face aux défis de notre environnement digital.Il aborde également la place de l’intelligence artificielle dans la création de plateformes et le développement de projets, tout en rappelant une nécessité fondamentale : savoir utiliser les nouvelles technologies, c’est bien, mais apprendre à les maîtriser et développer ses propres compétences, c’est encore mieux.Car construire un avenir numérique durable ne repose pas uniquement sur les outils technologiques, mais aussi sur les connaissances, la responsabilité et la capacité à apprendre continuellement.🎙️ Une intervention qui invite à repenser notre rapport au numérique et à mieux préparer les générations aux opportunités et aux défis technologiques.Découvrez cet épisode de Wolof Tech à l’occasion de la Nuit du Hack.#WolofTech #NuitDuHack #Cybersecurite #Numerique #IntelligenceArtificielle #InnovationDigitale",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/132418891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Ffec33d12-6e9d-1e46-bbfc-82c57c2b5486.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Cyberscurit--sommes-nous-prts-face-aux-menaces-numriques-de-demain----Ousmane-NDIAYE-e3v7jsb",
+        "video":  "dYra4BBncOo",
+        "image":  "assets/episodes/s15e19.jpg"
+    },
+    {
         "id":  "S15E18",
         "season":  15,
         "episode":  18,
