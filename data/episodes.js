@@ -1,6 +1,22 @@
 // Fichier genere par tools/update-episodes.ps1 - ne pas modifier a la main.
 window.WT_EPISODES = [
     {
+        "id":  "S15E21",
+        "season":  15,
+        "episode":  21,
+        "part":  0,
+        "kind":  "episode",
+        "title":  "Dakar Bitcoin Days : Demba partage sa vision du Bitcoin et de l’avenir de la jeunesse africaine",
+        "date":  "2026-12-29",
+        "duration":  "00:03:38",
+        "summary":  "Le Bitcoin représente-t-il une véritable opportunité pour la jeunesse africaine ? Et quelle place les étudiants peuvent-ils prendre dans la construction de cet…",
+        "description":  "Le Bitcoin représente-t-il une véritable opportunité pour la jeunesse africaine ? Et quelle place les étudiants peuvent-ils prendre dans la construction de cet écosystème ?\nDans cet épisode de Wolof Tech, Demba partage sa vision du Bitcoin, évoque l’intérêt des étudiants pour cette technologie et aborde la place qu’elle pourrait occuper dans ses futurs projets.\nEntre jeunesse, innovation et perspectives d’avenir, découvrez une discussion qui invite à mieux comprendre les possibilités offertes par l’univers du Bitcoin.\nLa jeunesse ne doit pas seulement observer les transformations numériques : elle doit aussi y prendre part !\n🎙️ Retrouvez nos contenus et nos échanges autour de la technologie, de l’innovation et de l’écosystème numérique africain.\n📲 Abonnez-vous à Wolof Tech pour ne rien manquer !\n#WolofTech #DakarBitcoinDays #Bitcoin #Blockchain #JeunesseAfricaine #Innovation #TechAfrica #Senegal",
+        "audio":  "https://anchor.fm/s/2d912044/podcast/play/132553634/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F6577ab6d-2850-2931-54b4-af6fcc0a69de.mp3",
+        "spotify":  "https://creators.spotify.com/pod/show/woloftech/episodes/Dakar-Bitcoin-Days--Demba-partage-sa-vision-du-Bitcoin-et-de-lavenir-de-la-jeunesse-africaine-e3vbnf2",
+        "video":  "YcgeHZC2_7U",
+        "image":  "assets/episodes/s15e21.jpg"
+    },
+    {
         "id":  "S15E20",
         "season":  15,
         "episode":  20,
